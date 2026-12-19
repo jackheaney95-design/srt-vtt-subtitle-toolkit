@@ -1,0 +1,17 @@
+{
+  "name": "captiondrop-subtitle-toolkit",
+  "version": "1.0.0",
+  "description": "Dependency-free TypeScript SRT / WebVTT / SBV parser, timestamp shifter, filler-word stripper and Shorts / Reels caption re-segmenter. Reference code from CaptionDrop.",
+  "license": "CC0-1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "homepage": "https://captiondrop.crispsuite.com",
+  "keywords": ["srt", "vtt", "webvtt", "sbv", "subtitles", "captions", "filler-words", "shorts", "reels", "whisper"],
+  "scripts": {
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
